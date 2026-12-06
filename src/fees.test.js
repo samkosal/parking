@@ -14,4 +14,7 @@ describe('parkingFee', () => {
             expect(parkingFee(61)).toBe(6);
     });
 
+    it('never charges more than $20', () => {
+            expect(parkingFee(600)).toBe(20);
+    });
 })
